@@ -1,0 +1,6 @@
+size=int(input("enter size"))
+list=list(map(int,input().split())) [:size]
+i=list.index(min(list))
+j=list.index(max(list))
+print(i+1)
+print(j+1)

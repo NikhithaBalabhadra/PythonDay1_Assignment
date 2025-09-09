@@ -1,0 +1,7 @@
+'''
+a,b,c=(input("Enter Student Name,Age,Grade: ").split())
+mydict={'Student Name':a ,'Age': b, 'Grade':c}
+print(mydict)
+'''
+a,b,c=(input("Enter Student Name,Age,Grade: ").split())
+print('Student Name:',*{a },",",'Age:',*{b},",", 'Grade:',*{c})

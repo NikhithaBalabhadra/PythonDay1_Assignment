@@ -1,0 +1,2 @@
+k=int(input())
+print("sum of first k natural numbers is",(k/2)*(k+1))

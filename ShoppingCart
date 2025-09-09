@@ -1,0 +1,7 @@
+item1,item2,item3=list(map(int,input("Enter the prices of three items respectively: ").split()))
+cartTotal=item1+item2+item3
+print('Cart Total:',cartTotal)
+if(cartTotal>100):
+    discount=(10/100)*cartTotal
+print('Discount Applied: ',discount)
+print('Final Total: ',cartTotal-discount)

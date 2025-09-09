@@ -1,0 +1,6 @@
+n,m=list(map(int,input().split()))
+prod=n*m
+if(prod**0.5)**2==prod:
+    print("yes")
+else:
+    print("no")

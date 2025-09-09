@@ -1,0 +1,25 @@
+balance=int(input())
+amount=int(input("Enter the amount to deposit or withdraw"))
+print("click 1 for deposit")
+print("click 2 for withdraw")
+n=int(input())
+def deposit(amount):
+    global balance
+    balance=balance+amount
+    return balance
+def withdraw(amount):
+    global balance
+    if(amount<balance):
+        balance=balance-amount
+        return balance
+        print("Balance: ",balance)
+    else:
+        print("Insufficient funds! Balance: ",balance)
+if(n==1):
+    print("Balance: ",deposit(amount))
+elif(n==2):
+    print(withdraw(amount))
+else:
+    print("invalid")
+
+

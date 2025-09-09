@@ -1,0 +1,21 @@
+num1,num2=list(map(int,input("Enter the numbers").split()))
+sum=0
+subtract=0
+multiply=0
+divide=0
+def add(num1,num2):
+    sum=num1+num2
+    return sum
+def Subtract(num1,num2):
+    subtract=num1-num2
+    return subtract
+def Multiply(num1,num2):
+    multiply=num1*num2
+    return multiply
+def Divide(num1,num2):
+    divide=num1/num2
+    return divide
+print('Add: ',add(num1,num2))
+print('Subtract: ',Subtract(num1,num2))
+print('Multiply: ',Multiply(num1,num2))
+print('Divide: ',Divide(num1,num2))

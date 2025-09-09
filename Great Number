@@ -1,0 +1,17 @@
+n=int(input())
+first =n
+prod=1
+sum=0
+
+while(n>0):
+    r=n%10
+    prod=prod*r
+    sum=sum+r
+    n=n//10
+
+if(first==sum+prod):
+    print("Great number")
+else:
+    print("Not great")
+
+

@@ -1,0 +1,6 @@
+n=int(input("enter number to check"))
+l,r=list(map(int,input("Enter range numbers").split()))
+if(l<n<r):
+    print("yes")
+else:
+    print("no")

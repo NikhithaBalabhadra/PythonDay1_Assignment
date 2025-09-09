@@ -1,0 +1,2 @@
+list=list(map(int,input("Enter values").split()))
+print(min(list))
